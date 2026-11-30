@@ -1,7 +1,19 @@
 {
-  "updated": "2026-11-29T21:08:07.650Z",
+  "updated": "2026-11-30T09:25:37.189Z",
   "forDomain": "blogelpuente.blogspot.com",
   "blogs": [
+    {
+      "name": "Camino Católico",
+      "url": "https://escucharlavozdelamor.blogspot.com/",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
+      "lastPosts": [
+        {
+          "title": "Isabel Rangel quedó atrapada en la masonería y el ocultismo: «Entré en una Iglesia, algo cambió dentro de mi y me siento hija de Dios que me rescató, me siento amada, liberada»",
+          "url": "https://escucharlavozdelamor.blogspot.com/2024/10/isabel-rangel-quedo-atrapada-en-la.html",
+          "date": "30/11/2026"
+        }
+      ]
+    },
     {
       "name": "El Puente",
       "url": "https://blogelpuente.blogspot.com/",
@@ -10,18 +22,6 @@
         {
           "title": "267 Chispas de vida a golpe de click con antonio rojas",
           "url": "https://blogelpuente.blogspot.com/2026/11/267-chispas-de-vida-golpe-de-click-con.html",
-          "date": "29/11/2026"
-        }
-      ]
-    },
-    {
-      "name": "Camino Católico",
-      "url": "https://escucharlavozdelamor.blogspot.com/",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
-      "lastPosts": [
-        {
-          "title": "Papa León Xiv en el Ángelus, 29-11-2026: «Vigilar es entrenarse para escuchar la voz del Señor y acoger su presencia mediante la oración, la Eucaristía, la confesión, la escucha de su Palabra y las obras de caridad»",
-          "url": "https://escucharlavozdelamor.blogspot.com/2026/11/papa-leon-xiv-en-el-angelus-29-11-2026.html",
           "date": "29/11/2026"
         }
       ]
