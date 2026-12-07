@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-06T21:03:34.655Z",
+  "updated": "2026-12-07T09:24:48.648Z",
   "forDomain": "escucharlavozdelamor.blogspot.com",
   "blogs": [
-    {
-      "name": "El Puente",
-      "url": "https://blogelpuente.blogspot.com/",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAYFBMVEX6/P3////+///9///7/f64uLirra28vb2vr6+1tbbKy8yampuXl5jQ0tPIyMjc29vh4eFQUFChoaLw8fLo6uv19vdiY2Snp6d7fHyfoaJ1dnfY2NmGh4eOj4/g4ODAwcFh6rhSAAAAlUlEQVQYlZWO2Q7CMAwEbcduzjY9AqG0NP//l7jAAxJPjCVLO7KlBfjB4BdGc3BRxMfoRZLrDWCHQxa0FmVs6OkU08hJ3GyOCeUlPDJ2FQHrR1jd+gLk36K3xJiinvlNBS+hUOG8lUsZB2AgmyvO19qFm9hVe1ELDpPtartveUcV1j2OtexzbGHYFwbQwqyjEJ3V/+cJWtsGPmMz4a0AAAAASUVORK5CYII=",
-      "lastPosts": [
-        {
-          "title": "20 Papas Y 1 Santo: La huella romana de toribio alfonso de mogrovejo (1578–2026). Mayorga y Zaña clausuran el año jubilar por el tricentenario de su canonización",
-          "url": "https://blogelpuente.blogspot.com/2026/12/20-papas-y-1-santo-la-huella-romana-de.html",
-          "date": "06/12/2026"
-        }
-      ]
-    },
     {
       "name": "Camino Católico",
       "url": "https://escucharlavozdelamor.blogspot.com/",
@@ -22,7 +10,7 @@
         {
           "title": "Tomás Ream y Luz Ivonne Ramírez se divorciaron durante 5 años, ella encontró otra pareja y él siguió rezando; hoy ayudan a matrimonios en crisis: «Dios tiene el poder de hacerlo todo nuevo»",
           "url": "https://escucharlavozdelamor.blogspot.com/2026/12/tomas-ream-y-luz-ivonne-ramirez-se.html",
-          "date": "06/12/2026"
+          "date": "07/12/2026"
         }
       ]
     },
@@ -32,8 +20,20 @@
       "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAeFBMVEVHcExdOB5WKw1bNx1cNhxSJRGgi3hcNx1VLRiXgG1XMBJFAACQd2RcNxxXLg5dOB5WLQv/+uv///RcNhz///KmkoFXLgz//e/w59f///lLGgC6qptsSTDj2ciNdWJRJACzopF/YUrOv7ByUjn48OBoQyfSxbbMvaxUNiQBAAAAEXRSTlMAc58IhlT9Fif6tIzd7M5N3fGpAdwAAACOSURBVBiVnY9JDsMwCEVJ46R2OqQ4eLYzdrj/DUu66bbqW6DPE0gA8A9Sze0B4KSSaT79VIhQnT2Riz2LJt4RnfeEqK1gUU0BsZixONSZV0E8NLqnGleHNHYsuoWHaU2aq7mxuLZBE70SkQ7JsrjkvBkfgjdL3gYWA2OjmaPdUw1wZGRlrZB7+N5b//zZG2p+CllhXK4xAAAAAElFTkSuQmCC",
       "lastPosts": [
         {
-          "title": "Los supuestos hijos de Santa María",
-          "url": "https://www.wikitolica.com/l/los-supuestos-hijos-de-santa-maria/",
+          "title": "Panteísmo",
+          "url": "https://www.wikitolica.com/p/panteismo/",
+          "date": "07/12/2026"
+        }
+      ]
+    },
+    {
+      "name": "El Puente",
+      "url": "https://blogelpuente.blogspot.com/",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAYFBMVEX6/P3////+///9///7/f64uLirra28vb2vr6+1tbbKy8yampuXl5jQ0tPIyMjc29vh4eFQUFChoaLw8fLo6uv19vdiY2Snp6d7fHyfoaJ1dnfY2NmGh4eOj4/g4ODAwcFh6rhSAAAAlUlEQVQYlZWO2Q7CMAwEbcduzjY9AqG0NP//l7jAAxJPjCVLO7KlBfjB4BdGc3BRxMfoRZLrDWCHQxa0FmVs6OkU08hJ3GyOCeUlPDJ2FQHrR1jd+gLk36K3xJiinvlNBS+hUOG8lUsZB2AgmyvO19qFm9hVe1ELDpPtartveUcV1j2OtexzbGHYFwbQwqyjEJ3V/+cJWtsGPmMz4a0AAAAASUVORK5CYII=",
+      "lastPosts": [
+        {
+          "title": "Padre Quintín Aldea Vaquero Sj (1920-2012), historiador zamorano y académico",
+          "url": "https://blogelpuente.blogspot.com/2026/12/padre-quintin-aldea-vaquero-sj-1920.html",
           "date": "06/12/2026"
         }
       ]
