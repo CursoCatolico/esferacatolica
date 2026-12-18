@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-18T06:12:24.444Z",
+  "updated": "2026-12-18T17:58:03.479Z",
   "forDomain": "escucharlavozdelamor.blogspot.com",
   "blogs": [
+    {
+      "name": "Camino Católico",
+      "url": "https://escucharlavozdelamor.blogspot.com/",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
+      "lastPosts": [
+        {
+          "title": "P. Roberto Pasolini en la 3ª meditación de Adviento ante el Papa León Xiv: «Dios no siempre viene en nuestra ayuda alejando los peligros que nos amenazan; lo hace devolviéndonos el valor para afrontarlos»",
+          "url": "https://escucharlavozdelamor.blogspot.com/2026/12/p-roberto-pasolini-en-la-3-meditacion.html",
+          "date": "18/12/2026"
+        }
+      ]
+    },
     {
       "name": "María Madre Celestial",
       "url": "https://mariamadrecelestial.jimdofree.com/",
@@ -10,18 +22,6 @@
         {
           "title": "Con una sonrisa",
           "url": "https://mariamadrecelestial.jimdofree.com/2026/12/17/con-una-sonrisa/",
-          "date": "17/12/2026"
-        }
-      ]
-    },
-    {
-      "name": "Camino Católico",
-      "url": "https://escucharlavozdelamor.blogspot.com/",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
-      "lastPosts": [
-        {
-          "title": "Arianna Valarezo: «Me alejé de Dios, sufría por falta de amor, abusé del alcohol, hice terapias con ayahuasca, chakras, hasta que en coma en la Uci Dios me tomó en sus manos»",
-          "url": "https://escucharlavozdelamor.blogspot.com/2022/04/arianna-valarezo-me-aleje-de-dios.html",
           "date": "17/12/2026"
         }
       ]
