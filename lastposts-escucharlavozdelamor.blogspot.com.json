@@ -1,16 +1,28 @@
 {
-  "updated": "2026-12-26T06:57:50.567Z",
+  "updated": "2026-12-26T17:54:45.151Z",
   "forDomain": "escucharlavozdelamor.blogspot.com",
   "blogs": [
+    {
+      "name": "María Madre Celestial",
+      "url": "https://mariamadrecelestial.jimdofree.com/",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAZlBMVEXp6eno6Ojm5ubn5+fu7u329vUAABHe3uDX19mnp6+EhJDz8/H4+PZqanpYWGrCwscQEB8AAAKnp6sVFS/NzdAnJz7///8EBCAAABWxsba8vMFAQFQdHTBycoEAAA2enqcvL0ZMTF/UuwigAAAAdklEQVQYlXXO6w6CMAwF4PWyDWkVUdEiOvT9X1KJwkaiJ/31JSc9zv0NIqxBlQsBjttdI1RAtW8PHks42mYGIJggLMDMtIJ4qhxkQK1Dh+fmYv0HSK5mQ92FW/wOQX9PqU025q8yDo9n7/MsUnEqedW7RdP9zgsyeQTkw4sWLQAAAABJRU5ErkJggg==",
+      "lastPosts": [
+        {
+          "title": "Nueva oportunidad",
+          "url": "https://mariamadrecelestial.jimdofree.com/2026/12/26/nueva-oportunidad/",
+          "date": "26/12/2026"
+        }
+      ]
+    },
     {
       "name": "Camino Católico",
       "url": "https://escucharlavozdelamor.blogspot.com/",
       "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
       "lastPosts": [
         {
-          "title": "Papa León Xiv en bendición Urbi et Orbi, 25-12-2026: «Solo el amor de Dios, su misericordiosa Encarnación puede despertarnos del sueño de la razón y de la responsabilidad, causa de tantas tragedias que afligen a la familia humana»",
-          "url": "https://escucharlavozdelamor.blogspot.com/2026/12/papa-leon-xiv-en-bendicion-urbi-et-orbi.html",
-          "date": "25/12/2026"
+          "title": "Papa León Xiv en el Ángelus, 26-12-2026: «La memoria de San Esteban nos enseña que Dios siempre saca el bien del mal y vence la culpa mediante el perdón»",
+          "url": "https://escucharlavozdelamor.blogspot.com/2026/12/papa-leon-xiv-en-el-angelus-26-12-2026.html",
+          "date": "26/12/2026"
         }
       ]
     },
@@ -23,18 +35,6 @@
           "title": "Calenda de Navidad",
           "url": "https://www.wikitolica.com/c/calenda-de-navidad/",
           "date": "25/12/2026"
-        }
-      ]
-    },
-    {
-      "name": "María Madre Celestial",
-      "url": "https://mariamadrecelestial.jimdofree.com/",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAZlBMVEXp6eno6Ojm5ubn5+fu7u329vUAABHe3uDX19mnp6+EhJDz8/H4+PZqanpYWGrCwscQEB8AAAKnp6sVFS/NzdAnJz7///8EBCAAABWxsba8vMFAQFQdHTBycoEAAA2enqcvL0ZMTF/UuwigAAAAdklEQVQYlXXO6w6CMAwF4PWyDWkVUdEiOvT9X1KJwkaiJ/31JSc9zv0NIqxBlQsBjttdI1RAtW8PHks42mYGIJggLMDMtIJ4qhxkQK1Dh+fmYv0HSK5mQ92FW/wOQX9PqU025q8yDo9n7/MsUnEqedW7RdP9zgsyeQTkw4sWLQAAAABJRU5ErkJggg==",
-      "lastPosts": [
-        {
-          "title": "Jesús es la esperanza y la vida eterna",
-          "url": "https://mariamadrecelestial.jimdofree.com/2026/12/23/jes%C3%BAs-es-la-esperanza-y-la-vida-eterna/",
-          "date": "23/12/2026"
         }
       ]
     },
