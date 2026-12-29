@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-28T23:10:55.440Z",
+  "updated": "2026-12-29T07:52:42.103Z",
   "forDomain": "elobservadorenlinea.com",
   "blogs": [
+    {
+      "name": "Camino Católico",
+      "url": "https://escucharlavozdelamor.blogspot.com/",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
+      "lastPosts": [
+        {
+          "title": "El corazón de Magdalena Hernández se detuvo y su esposo clamó cuatro días a Dios: «sálvala, sálvala»; un sacerdote la encomendó a la Virgen de San Juan de los Lagos que respondió y ella salió del coma",
+          "url": "https://escucharlavozdelamor.blogspot.com/2026/12/el-corazon-de-magdalena-hernandez-se.html",
+          "date": "29/12/2026"
+        }
+      ]
+    },
     {
       "name": "María Madre Celestial",
       "url": "https://mariamadrecelestial.jimdofree.com/",
@@ -10,18 +22,6 @@
         {
           "title": "A la luz por la cruz",
           "url": "https://mariamadrecelestial.jimdofree.com/2026/12/28/a-la-luz-por-la-cruz/",
-          "date": "28/12/2026"
-        }
-      ]
-    },
-    {
-      "name": "Camino Católico",
-      "url": "https://escucharlavozdelamor.blogspot.com/",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
-      "lastPosts": [
-        {
-          "title": "Gabrielle Neuville, devastada por dos abortos espontáneos: «El Buen Dios se hizo presente, de forma tangible, estaba entre nosotros; ¡Un auténtico síndrome del Monte Tabor! Nuestros pequeños son una ventana al cielo»",
-          "url": "https://escucharlavozdelamor.blogspot.com/2025/09/gabrielle-neuville-devastada-por-dos.html",
           "date": "28/12/2026"
         }
       ]
