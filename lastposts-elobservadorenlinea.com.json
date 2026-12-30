@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-29T20:37:06.765Z",
+  "updated": "2026-12-30T07:35:37.221Z",
   "forDomain": "elobservadorenlinea.com",
   "blogs": [
+    {
+      "name": "El Observador",
+      "url": "https://elobservadorenlinea.com/",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAmVBMVEVHcEwgGxwcGRldW1sZFhdRYmN9e3zzExMbFxi1s7RsamsZHyDzBwcjHyAZICEaFxgPDQ0eGhsjHyAjHyAjHyCEi4wPBwp2dHQbFxiXlZXGxcUjHyAAICEAERMNBAepqKjS0dFRTk9+jI1+fHz////wYwEjHyDwBgZlY2TwAgERCgwaFRZ6eXkAICFOS0wtKSqVlJQGAAA+Ozwv7TbLAAAAJXRSTlMAypX7G/LP/ghr/Nz7MnpPYaDktPbf2eD3s2jp/OPCyUHc8uAq0XrYGwAAAKFJREFUGJVdzscWwiAQQFGaSkiP6fZyJjGkqP//cTJwsvEtWFxggJD/Wg9rE5aySCD0AywLjJqyFGAvEYpno8bE7IkcMoSt0Jra6wlAhMBAxxYkwMFAdZtnz73gA5Bef5XiFwcUYXhwzq8OMgvbUtdinWHBfMANjc1PEGSty3WmIP1HNdX4PocypJCHhNw3WHGajpMf4bGdLehMAa7k5erWfs5SEvYClySZAAAAAElFTkSuQmCC",
+      "lastPosts": [
+        {
+          "title": "Muere el cardenal Felipe Arizmendi, el obispo que defendió las lenguas y la dignidad de los pueblos indígenas",
+          "url": "https://elobservadorenlinea.com/2026/12/muere-el-cardenal-felipe-arizmendi-el-obispo-que-defendio-las-lenguas-y-la-dignidad-de-los-pueblos-indigenas/?utm_source=rss&utm_medium=rss&utm_campaign=muere-el-cardenal-felipe-arizmendi-el-obispo-que-defendio-las-lenguas-y-la-dignidad-de-los-pueblos-indigenas",
+          "date": "30/12/2026"
+        }
+      ]
+    },
     {
       "name": "María Madre Celestial",
       "url": "https://mariamadrecelestial.jimdofree.com/",
@@ -22,18 +34,6 @@
         {
           "title": "Mojca Giacomelli: «Me introduje en la Nueva Era, fui a ejercicios espirituales y sentí que Jesús estaba ante mí y me decía: ‘Si todo el mundo no te entiende, yo te amo’; tuve 5 hijos y me divorcié, pero Dios me ha guiado con claridad»",
           "url": "https://escucharlavozdelamor.blogspot.com/2025/11/mojca-giacomelli-me-introduje-en-la.html",
-          "date": "29/12/2026"
-        }
-      ]
-    },
-    {
-      "name": "El Observador",
-      "url": "https://elobservadorenlinea.com/",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAmVBMVEVHcEwgGxwcGRldW1sZFhdRYmN9e3zzExMbFxi1s7RsamsZHyDzBwcjHyAZICEaFxgPDQ0eGhsjHyAjHyAjHyCEi4wPBwp2dHQbFxiXlZXGxcUjHyAAICEAERMNBAepqKjS0dFRTk9+jI1+fHz////wYwEjHyDwBgZlY2TwAgERCgwaFRZ6eXkAICFOS0wtKSqVlJQGAAA+Ozwv7TbLAAAAJXRSTlMAypX7G/LP/ghr/Nz7MnpPYaDktPbf2eD3s2jp/OPCyUHc8uAq0XrYGwAAAKFJREFUGJVdzscWwiAQQFGaSkiP6fZyJjGkqP//cTJwsvEtWFxggJD/Wg9rE5aySCD0AywLjJqyFGAvEYpno8bE7IkcMoSt0Jra6wlAhMBAxxYkwMFAdZtnz73gA5Bef5XiFwcUYXhwzq8OMgvbUtdinWHBfMANjc1PEGSty3WmIP1HNdX4PocypJCHhNw3WHGajpMf4bGdLehMAa7k5erWfs5SEvYClySZAAAAAElFTkSuQmCC",
-      "lastPosts": [
-        {
-          "title": "Sorpresas de bondad en el laberinto de la maldad",
-          "url": "https://elobservadorenlinea.com/2026/12/sorpresas-de-bondad-en-el-laberinto-de-la-maldad/?utm_source=rss&utm_medium=rss&utm_campaign=sorpresas-de-bondad-en-el-laberinto-de-la-maldad",
           "date": "29/12/2026"
         }
       ]
