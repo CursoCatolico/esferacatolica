@@ -1,28 +1,16 @@
 {
-  "updated": "2026-12-31T07:40:21.597Z",
+  "updated": "2026-12-31T20:23:47.147Z",
   "forDomain": "wikitolica.com",
   "blogs": [
-    {
-      "name": "El Puente",
-      "url": "https://blogelpuente.blogspot.com/",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAYFBMVEX6/P3////+///9///7/f64uLirra28vb2vr6+1tbbKy8yampuXl5jQ0tPIyMjc29vh4eFQUFChoaLw8fLo6uv19vdiY2Snp6d7fHyfoaJ1dnfY2NmGh4eOj4/g4ODAwcFh6rhSAAAAlUlEQVQYlZWO2Q7CMAwEbcduzjY9AqG0NP//l7jAAxJPjCVLO7KlBfjB4BdGc3BRxMfoRZLrDWCHQxa0FmVs6OkU08hJ3GyOCeUlPDJ2FQHrR1jd+gLk36K3xJiinvlNBS+hUOG8lUsZB2AgmyvO19qFm9hVe1ELDpPtartveUcV1j2OtexzbGHYFwbQwqyjEJ3V/+cJWtsGPmMz4a0AAAAASUVORK5CYII=",
-      "lastPosts": [
-        {
-          "title": "El venerable Padre Tomás Morales, S.I. (1908-1994) en Valladolid: Huella de un apóstol",
-          "url": "https://blogelpuente.blogspot.com/2026/12/el-venerable-padre-tomas-morales-si.html",
-          "date": "30/12/2026"
-        }
-      ]
-    },
     {
       "name": "Camino Católico",
       "url": "https://escucharlavozdelamor.blogspot.com/",
       "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
       "lastPosts": [
         {
-          "title": "Lynda Rozell: «Murió un amigo, me enfadé con Dios y recé por primera vez en años, una voz me decía: ‘ve a la iglesia y reza por él’; fui a Misa, me confesé tras 18 años sin hacerlo y vivo mi fe en una autocaravana como nómada evangelizando»",
-          "url": "https://escucharlavozdelamor.blogspot.com/2026/12/lynda-rozell-murio-un-amigo-me-enfade.html",
-          "date": "30/12/2026"
+          "title": "Papa León Xiv en homilía en el Te Deum, 31-12-2026: «Con la fe de María podemos llegar a ser tejedores de esperanza, para que la presencia de Jesús crezca entre nosotros y tome forma su reino»",
+          "url": "https://escucharlavozdelamor.blogspot.com/2026/12/papa-leon-xiv-en-homilia-en-el-te-deum.html",
+          "date": "31/12/2026"
         }
       ]
     },
@@ -32,8 +20,20 @@
       "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAmVBMVEVHcEwgGxwcGRldW1sZFhdRYmN9e3zzExMbFxi1s7RsamsZHyDzBwcjHyAZICEaFxgPDQ0eGhsjHyAjHyAjHyCEi4wPBwp2dHQbFxiXlZXGxcUjHyAAICEAERMNBAepqKjS0dFRTk9+jI1+fHz////wYwEjHyDwBgZlY2TwAgERCgwaFRZ6eXkAICFOS0wtKSqVlJQGAAA+Ozwv7TbLAAAAJXRSTlMAypX7G/LP/ghr/Nz7MnpPYaDktPbf2eD3s2jp/OPCyUHc8uAq0XrYGwAAAKFJREFUGJVdzscWwiAQQFGaSkiP6fZyJjGkqP//cTJwsvEtWFxggJD/Wg9rE5aySCD0AywLjJqyFGAvEYpno8bE7IkcMoSt0Jra6wlAhMBAxxYkwMFAdZtnz73gA5Bef5XiFwcUYXhwzq8OMgvbUtdinWHBfMANjc1PEGSty3WmIP1HNdX4PocypJCHhNw3WHGajpMf4bGdLehMAa7k5erWfs5SEvYClySZAAAAAElFTkSuQmCC",
       "lastPosts": [
         {
-          "title": "Pésame de León Xiv: cardenal Arizmendi, pastor de los pueblos indígenas",
-          "url": "https://elobservadorenlinea.com/2026/12/pesame-de-leon-xiv-cardenal-arizmendi-pastor-de-los-pueblos-indigenas/?utm_source=rss&utm_medium=rss&utm_campaign=pesame-de-leon-xiv-cardenal-arizmendi-pastor-de-los-pueblos-indigenas",
+          "title": "«2026» del Papa León Xiv: misionero entre la fragilidad y belleza del mundo",
+          "url": "https://elobservadorenlinea.com/2026/12/2026-del-papa-leon-xiv-misionero-entre-la-fragilidad-y-belleza-del-mundo/?utm_source=rss&utm_medium=rss&utm_campaign=2026-del-papa-leon-xiv-misionero-entre-la-fragilidad-y-belleza-del-mundo",
+          "date": "31/12/2026"
+        }
+      ]
+    },
+    {
+      "name": "El Puente",
+      "url": "https://blogelpuente.blogspot.com/",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAYFBMVEX6/P3////+///9///7/f64uLirra28vb2vr6+1tbbKy8yampuXl5jQ0tPIyMjc29vh4eFQUFChoaLw8fLo6uv19vdiY2Snp6d7fHyfoaJ1dnfY2NmGh4eOj4/g4ODAwcFh6rhSAAAAlUlEQVQYlZWO2Q7CMAwEbcduzjY9AqG0NP//l7jAAxJPjCVLO7KlBfjB4BdGc3BRxMfoRZLrDWCHQxa0FmVs6OkU08hJ3GyOCeUlPDJ2FQHrR1jd+gLk36K3xJiinvlNBS+hUOG8lUsZB2AgmyvO19qFm9hVe1ELDpPtartveUcV1j2OtexzbGHYFwbQwqyjEJ3V/+cJWtsGPmMz4a0AAAAASUVORK5CYII=",
+      "lastPosts": [
+        {
+          "title": "El venerable Padre Tomás Morales, S.I. (1908-1994) en Valladolid: Huella de un apóstol",
+          "url": "https://blogelpuente.blogspot.com/2026/12/el-venerable-padre-tomas-morales-si.html",
           "date": "30/12/2026"
         }
       ]

@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-31T07:40:21.597Z",
+  "updated": "2026-12-31T20:23:47.147Z",
   "forDomain": "escucharlavozdelamor.blogspot.com",
   "blogs": [
+    {
+      "name": "Camino Católico",
+      "url": "https://escucharlavozdelamor.blogspot.com/",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
+      "lastPosts": [
+        {
+          "title": "Papa León Xiv en homilía en el Te Deum, 31-12-2026: «Con la fe de María podemos llegar a ser tejedores de esperanza, para que la presencia de Jesús crezca entre nosotros y tome forma su reino»",
+          "url": "https://escucharlavozdelamor.blogspot.com/2026/12/papa-leon-xiv-en-homilia-en-el-te-deum.html",
+          "date": "31/12/2026"
+        }
+      ]
+    },
     {
       "name": "El Puente",
       "url": "https://blogelpuente.blogspot.com/",
@@ -22,18 +34,6 @@
         {
           "title": "Balance del año",
           "url": "https://mariamadrecelestial.jimdofree.com/2026/12/30/balance-del-a%C3%B1o/",
-          "date": "30/12/2026"
-        }
-      ]
-    },
-    {
-      "name": "Camino Católico",
-      "url": "https://escucharlavozdelamor.blogspot.com/",
-      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVQ4jWNkgIJ/aUz/GUgATLP+MTIwMDAwkqMZ2RBGcjXDAAuGSEQPA4NFAgMDhwBC7MIGBoYlKQwMXz5gugJDs0MBqmYGBgYGgwAGhow1WF2AaoBFAoK9IAGCf0BtVXFgYJAxIOAFmM1rChgYTixBiCcsQLiEgYGB4ckFuBRqIM74g9WZGCADYS8THmVEAcxYYGCAeGHPFFQxlxwGhpAJBAz48QESDiETMKMMpvkHqjiqAScWQKKRgQERcOjgBKo4qgErSiA0ekKC2XxiAUINFFCclCnPTDAOudkZAEkvQ+XgMBz1AAAAAElFTkSuQmCC",
-      "lastPosts": [
-        {
-          "title": "Lynda Rozell: «Murió un amigo, me enfadé con Dios y recé por primera vez en años, una voz me decía: ‘ve a la iglesia y reza por él’; fui a Misa, me confesé tras 18 años sin hacerlo y vivo mi fe en una autocaravana como nómada evangelizando»",
-          "url": "https://escucharlavozdelamor.blogspot.com/2026/12/lynda-rozell-murio-un-amigo-me-enfade.html",
           "date": "30/12/2026"
         }
       ]
